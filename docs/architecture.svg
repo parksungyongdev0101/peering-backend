@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/>
+    </marker>
+    <style>
+      .box{fill:#ffffff;stroke:#374151;stroke-width:1.5}
+      .grp{fill:#f9fafb;stroke:#9ca3af;stroke-width:1.2;stroke-dasharray:5 4}
+      .db{fill:#fffbeb;stroke:#b45309;stroke-width:1.5}
+      .t{font-size:14px;fill:#111827;font-weight:600}
+      .s{font-size:11.5px;fill:#4b5563}
+      .g{font-size:12px;fill:#6b7280;font-weight:600}
+      .e{stroke:#4b5563;stroke-width:1.4;fill:none;marker-end:url(#a)}
+      .d{stroke:#9ca3af;stroke-width:1.2;fill:none;stroke-dasharray:4 4;marker-end:url(#a)}
+      .l{font-size:11px;fill:#374151}
+      .nr{fill:#dc2626}
+      .no{fill:#ea580c}
+      .n{font-size:12px;fill:#fff;font-weight:700;text-anchor:middle}
+    </style>
+  </defs>
+  <rect width="1000" height="600" fill="#ffffff"/>
+
+  <!-- Clients -->
+  <rect class="grp" x="20" y="40" width="210" height="430" rx="10"/>
+  <text class="g" x="34" y="62">클라이언트</text>
+  <rect class="box" x="40" y="80" width="170" height="64" rx="8"/>
+  <text class="t" x="54" y="106">웹 (교사, 관리자)</text>
+  <text class="s" x="54" y="126">Next.js, Vercel</text>
+  <rect class="box" x="40" y="190" width="170" height="78" rx="8"/>
+  <text class="t" x="54" y="216">모바일 앱</text>
+  <text class="s" x="54" y="236">React Native</text>
+  <text class="s" x="54" y="254">NFC 카드 태그, 오프라인 큐</text>
+  <rect class="box" x="40" y="314" width="170" height="64" rx="8"/>
+  <text class="t" x="54" y="340">시간표 파일 업로드</text>
+  <text class="s" x="54" y="360">HWP, XLSX, PDF, 사진</text>
+  <rect class="box" x="40" y="396" width="170" height="56" rx="8"/>
+  <text class="t" x="54" y="420">교사 문의</text>
+  <text class="s" x="54" y="438">카카오톡 챗봇, 웹</text>
+
+  <!-- Middle -->
+  <rect class="box" x="300" y="80" width="200" height="64" rx="8"/>
+  <text class="t" x="314" y="106">Vercel 미들웨어</text>
+  <text class="s" x="314" y="126">JWT 로컬 검증 (JWKS 캐시)</text>
+
+  <rect class="box" x="300" y="200" width="200" height="140" rx="8"/>
+  <text class="t" x="314" y="226">API 서버 (Fastify)</text>
+  <text class="s" x="314" y="246">requireAuth: JWT 로컬 검증</text>
+  <text class="s" x="314" y="266">rate limit, 입력 검증</text>
+  <text class="s" x="314" y="286">시간표 파서</text>
+  <text class="s" x="326" y="304">규칙 파서 + LLM 재해석</text>
+  <text class="s" x="314" y="324">문의 접수 즉시 응답</text>
+
+  <!-- DB -->
+  <rect class="grp" x="590" y="40" width="250" height="430" rx="10"/>
+  <text class="g" x="604" y="62">Supabase</text>
+  <rect class="db" x="610" y="80" width="210" height="250" rx="8"/>
+  <text class="t" x="624" y="106">PostgreSQL</text>
+  <text class="s" x="624" y="132">RLS: 학교 단위 접근 제한</text>
+  <text class="s" x="624" y="158">RPC 함수 실행 권한</text>
+  <text class="s" x="624" y="184">인덱스, 통계(analyze)</text>
+  <text class="s" x="624" y="210">tag_events</text>
+  <text class="s" x="636" y="228">(teacher_id, client_event_id) 유니크</text>
+  <text class="s" x="624" y="254">원장 재계산 함수</text>
+  <text class="s" x="624" y="280">app_errors (서버 오류 기록)</text>
+  <text class="s" x="624" y="306">학생 925명, 배치 8천여 건</text>
+  <rect class="box" x="610" y="360" width="210" height="56" rx="8"/>
+  <text class="t" x="624" y="384">Auth</text>
+  <text class="s" x="624" y="402">ES256 서명, JWKS 공개키</text>
+
+  <!-- External -->
+  <rect class="box" x="880" y="200" width="100" height="56" rx="8"/>
+  <text class="t" x="892" y="224">OpenRouter</text>
+  <text class="s" x="892" y="242">VLM, LLM</text>
+  <rect class="box" x="880" y="396" width="100" height="56" rx="8"/>
+  <text class="t" x="892" y="420">Slack</text>
+  <text class="s" x="892" y="438">문의 알림</text>
+
+  <!-- Edges -->
+  <path class="e" d="M210,112 L298,112"/>
+  <path class="e" d="M500,112 L608,112"/>
+  <text class="l" x="514" y="104">세션 클라이언트</text>
+  <path class="e" d="M210,128 C255,150 260,215 298,230"/>
+  <path class="e" d="M210,236 L298,250"/>
+  <path class="e" d="M210,206 C240,176 250,176 280,176 L606,176"/>
+  <text class="l" x="350" y="170">RPC record_nfc_rewards</text>
+  <path class="e" d="M210,346 C250,340 260,300 298,296"/>
+  <path class="e" d="M210,424 C260,420 270,335 298,326"/>
+  <path class="e" d="M500,270 L608,270"/>
+  <text class="l" x="510" y="262">service / 사용자 권한</text>
+  <path class="e" d="M420,340 L420,488 L860,488 L860,228 L878,228"/>
+  <path class="e" d="M450,340 L450,500 L930,500 L930,454"/>
+  <path class="d" d="M608,392 L475,392 L475,343"/>
+  <text class="l" x="486" y="384">JWKS 공개키 (캐시)</text>
+
+  <!-- Markers: red = 점검으로 찾은 것, orange = 문의에서 찾은 것 -->
+  <circle class="nr" cx="300" cy="80" r="11"/><text class="n" x="300" y="84">1</text>
+  <circle class="nr" cx="610" cy="158" r="11"/><text class="n" x="610" y="162">2</text>
+  <circle class="nr" cx="610" cy="132" r="11"/><text class="n" x="610" y="136">3</text>
+  <circle class="no" cx="610" cy="280" r="11"/><text class="n" x="610" y="284">4</text>
+  <circle class="no" cx="610" cy="216" r="11"/><text class="n" x="610" y="220">5</text>
+  <circle class="no" cx="500" cy="300" r="11"/><text class="n" x="500" y="304">6</text>
+
+  <!-- Legend -->
+  <circle class="nr" cx="40" cy="540" r="8"/><text class="l" x="54" y="544">운영 중 점검으로 찾아 고친 지점 (1 인증, 2 함수 권한, 3 RLS 성능)</text>
+  <circle class="no" cx="40" cy="566" r="8"/><text class="l" x="54" y="570">교사 문의에서 찾아 고친 지점 (4 조용한 실패, 5 NFC 중복 기록, 6 시간표 인식)</text>
+</svg>
